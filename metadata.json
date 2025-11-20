@@ -1,0 +1,7 @@
+{
+  "name": "WheeloohApp",
+  "description": "An accessible travel companion app helping users with disabilities find accessible hotels, restaurants, and transport.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
